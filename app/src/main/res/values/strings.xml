@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Поиск рецептов</string>
+    <string name="recipes_title">Поиск рецептов</string>
+    <string name="search_title">Что приготовим?</string>
+    <string name="search_subtitle">Spoonacular API · рецепты с фото и калориями</string>
+    <string name="search_hint">Паста, суп, карри, салат…</string>
+    <string name="find">Найти</string>
+    <string name="all_recipes">Все рецепты</string>
+
+    <string name="last_recipe">Последний выбранный рецепт</string>
+    <string name="last_saved_hint">Сохранён в приложении</string>
+    <string name="last_meta">Готовка %1$d мин · %2$d порции</string>
+
+    <string name="edit">Изменить</string>
+    <string name="edit_dialog_title">Редактирование рецепта</string>
+    <string name="edit_title_label">Название рецепта</string>
+    <string name="edit_calories_label">Калорийность, ккал</string>
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="saved">Сохранено</string>
+    <string name="title_required">Введите название рецепта</string>
+
+    <string name="kcal_value">%1$d ккал</string>
+    <string name="minutes_value">%1$d мин</string>
+    <string name="servings_value">%1$d порц.</string>
+    <string name="list_meta">%1$d мин · %2$d порции</string>
+
+    <string name="detail_about">О блюде</string>
+    <string name="calories_short">Калории</string>
+    <string name="time_short">Время</string>
+    <string name="servings_short">Порции</string>
+    <string name="back">Назад</string>
+    <string name="no_results">Ничего не нашлось.\nПопробуйте другой запрос.</string>
+</resources>

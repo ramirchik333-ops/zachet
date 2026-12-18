@@ -1,0 +1,118 @@
+[
+    {
+        "merged": "com.example.recipefinder.app-debug-42:/drawable_bg_search.xml.flat",
+        "source": "com.example.recipefinder.app-main-44:/drawable/bg_search.xml"
+    },
+    {
+        "merged": "com.example.recipefinder.app-debug-42:/drawable_ripple_card.xml.flat",
+        "source": "com.example.recipefinder.app-main-44:/drawable/ripple_card.xml"
+    },
+    {
+        "merged": "com.example.recipefinder.app-debug-42:/drawable_bg_header.xml.flat",
+        "source": "com.example.recipefinder.app-main-44:/drawable/bg_header.xml"
+    },
+    {
+        "merged": "com.example.recipefinder.app-debug-42:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.recipefinder.app-main-44:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.recipefinder.app-debug-42:/layout_dialog_edit.xml.flat",
+        "source": "com.example.recipefinder.app-main-44:/layout/dialog_edit.xml"
+    },
+    {
+        "merged": "com.example.recipefinder.app-debug-42:/drawable_bg_stat.xml.flat",
+        "source": "com.example.recipefinder.app-main-44:/drawable/bg_stat.xml"
+    },
+    {
+        "merged": "com.example.recipefinder.app-debug-42:/drawable-nodpi_dish_pancakes.png.flat",
+        "source": "com.example.recipefinder.app-main-44:/drawable-nodpi/dish_pancakes.png"
+    },
+    {
+        "merged": "com.example.recipefinder.app-debug-42:/drawable_bg_gradient.xml.flat",
+        "source": "com.example.recipefinder.app-main-44:/drawable/bg_gradient.xml"
+    },
+    {
+        "merged": "com.example.recipefinder.app-debug-42:/layout_fragment_detail.xml.flat",
+        "source": "com.example.recipefinder.app-main-44:/layout/fragment_detail.xml"
+    },
+    {
+        "merged": "com.example.recipefinder.app-debug-42:/drawable_ic_placeholder.xml.flat",
+        "source": "com.example.recipefinder.app-main-44:/drawable/ic_placeholder.xml"
+    },
+    {
+        "merged": "com.example.recipefinder.app-debug-42:/drawable_bg_sheet.xml.flat",
+        "source": "com.example.recipefinder.app-main-44:/drawable/bg_sheet.xml"
+    },
+    {
+        "merged": "com.example.recipefinder.app-debug-42:/layout_fragment_list.xml.flat",
+        "source": "com.example.recipefinder.app-main-44:/layout/fragment_list.xml"
+    },
+    {
+        "merged": "com.example.recipefinder.app-debug-42:/drawable_bg_image_scrim.xml.flat",
+        "source": "com.example.recipefinder.app-main-44:/drawable/bg_image_scrim.xml"
+    },
+    {
+        "merged": "com.example.recipefinder.app-debug-42:/drawable_bg_chip.xml.flat",
+        "source": "com.example.recipefinder.app-main-44:/drawable/bg_chip.xml"
+    },
+    {
+        "merged": "com.example.recipefinder.app-debug-42:/drawable_bg_thumb.xml.flat",
+        "source": "com.example.recipefinder.app-main-44:/drawable/bg_thumb.xml"
+    },
+    {
+        "merged": "com.example.recipefinder.app-debug-42:/drawable-nodpi_dish_berry.png.flat",
+        "source": "com.example.recipefinder.app-main-44:/drawable-nodpi/dish_berry.png"
+    },
+    {
+        "merged": "com.example.recipefinder.app-debug-42:/drawable_ic_kcal.xml.flat",
+        "source": "com.example.recipefinder.app-main-44:/drawable/ic_kcal.xml"
+    },
+    {
+        "merged": "com.example.recipefinder.app-debug-42:/drawable-nodpi_dish_curry.png.flat",
+        "source": "com.example.recipefinder.app-main-44:/drawable-nodpi/dish_curry.png"
+    },
+    {
+        "merged": "com.example.recipefinder.app-debug-42:/drawable_ic_back.xml.flat",
+        "source": "com.example.recipefinder.app-main-44:/drawable/ic_back.xml"
+    },
+    {
+        "merged": "com.example.recipefinder.app-debug-42:/drawable_bg_pill.xml.flat",
+        "source": "com.example.recipefinder.app-main-44:/drawable/bg_pill.xml"
+    },
+    {
+        "merged": "com.example.recipefinder.app-debug-42:/drawable-nodpi_dish_salad.png.flat",
+        "source": "com.example.recipefinder.app-main-44:/drawable-nodpi/dish_salad.png"
+    },
+    {
+        "merged": "com.example.recipefinder.app-debug-42:/drawable_ic_search.xml.flat",
+        "source": "com.example.recipefinder.app-main-44:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.example.recipefinder.app-debug-42:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.recipefinder.app-main-44:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.recipefinder.app-debug-42:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.recipefinder.app-main-44:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.recipefinder.app-debug-42:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.recipefinder.app-main-44:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.recipefinder.app-debug-42:/drawable-nodpi_dish_pasta.png.flat",
+        "source": "com.example.recipefinder.app-main-44:/drawable-nodpi/dish_pasta.png"
+    },
+    {
+        "merged": "com.example.recipefinder.app-debug-42:/layout_item_recipe.xml.flat",
+        "source": "com.example.recipefinder.app-main-44:/layout/item_recipe.xml"
+    },
+    {
+        "merged": "com.example.recipefinder.app-debug-42:/drawable-nodpi_dish_soup.png.flat",
+        "source": "com.example.recipefinder.app-main-44:/drawable-nodpi/dish_soup.png"
+    },
+    {
+        "merged": "com.example.recipefinder.app-debug-42:/layout_activity_main.xml.flat",
+        "source": "com.example.recipefinder.app-main-44:/layout/activity_main.xml"
+    }
+]

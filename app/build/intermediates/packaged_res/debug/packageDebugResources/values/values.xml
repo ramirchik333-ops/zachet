@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="lilac">#C9B6FF</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="text_primary">#241247</color>
+    <color name="text_secondary">#6E5B96</color>
+    <color name="violet_100">#EDE7FF</color>
+    <color name="violet_200">#D3C6FF</color>
+    <color name="violet_400">#9B7BFF</color>
+    <color name="violet_50">#F7F4FF</color>
+    <color name="violet_500">#7B4DFF</color>
+    <color name="violet_600">#5B2BB5</color>
+    <color name="violet_700">#3D1B7A</color>
+    <color name="violet_800">#2A1358</color>
+    <color name="violet_900">#1B0B3B</color>
+    <color name="white">#FFFFFF</color>
+    <string name="all_recipes">Все рецепты</string>
+    <string name="app_name">Поиск рецептов</string>
+    <string name="back">Назад</string>
+    <string name="calories_short">Калории</string>
+    <string name="cancel">Отмена</string>
+    <string name="detail_about">О блюде</string>
+    <string name="edit">Изменить</string>
+    <string name="edit_calories_label">Калорийность, ккал</string>
+    <string name="edit_dialog_title">Редактирование рецепта</string>
+    <string name="edit_title_label">Название рецепта</string>
+    <string name="find">Найти</string>
+    <string name="kcal_value">%1$d ккал</string>
+    <string name="last_meta">Готовка %1$d мин · %2$d порции</string>
+    <string name="last_recipe">Последний выбранный рецепт</string>
+    <string name="last_saved_hint">Сохранён в приложении</string>
+    <string name="list_meta">%1$d мин · %2$d порции</string>
+    <string name="minutes_value">%1$d мин</string>
+    <string name="no_results">Ничего не нашлось.\nПопробуйте другой запрос.</string>
+    <string name="recipes_title">Поиск рецептов</string>
+    <string name="save">Сохранить</string>
+    <string name="saved">Сохранено</string>
+    <string name="search_hint">Паста, суп, карри, салат…</string>
+    <string name="search_subtitle">Spoonacular API · рецепты с фото и калориями</string>
+    <string name="search_title">Что приготовим?</string>
+    <string name="servings_short">Порции</string>
+    <string name="servings_value">%1$d порц.</string>
+    <string name="time_short">Время</string>
+    <string name="title_required">Введите название рецепта</string>
+    <style name="TextAppearance.RecipeFinder.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+    <style name="TextAppearance.RecipeFinder.Chip" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textColor">@color/violet_700</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.RecipeFinder.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+    <style name="Theme.RecipeFinder" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/violet_500</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/violet_100</item>
+        <item name="colorOnPrimaryContainer">@color/violet_900</item>
+        <item name="colorSecondary">@color/violet_600</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSurface">@color/violet_50</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/violet_100</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="android:statusBarColor">@color/violet_700</item>
+        <item name="android:navigationBarColor">@color/violet_50</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">@color/violet_50</item>
+        <item name="indicatorColor">@color/violet_500</item>
+    </style>
+    <style name="Theme.RecipeFinder.Splash" parent="Theme.RecipeFinder">
+        <item name="android:windowBackground">@drawable/bg_gradient</item>
+    </style>
+    <style name="Widget.RecipeFinder.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">24dp</item>
+        <item name="cardElevation">6dp</item>
+        <item name="cardBackgroundColor">@color/surface_card</item>
+        <item name="strokeColor">@color/violet_100</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:layout_marginBottom">14dp</item>
+    </style>
+</resources>

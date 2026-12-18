@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="violet_900">#1B0B3B</color>
+    <color name="violet_800">#2A1358</color>
+    <color name="violet_700">#3D1B7A</color>
+    <color name="violet_600">#5B2BB5</color>
+    <color name="violet_500">#7B4DFF</color>
+    <color name="violet_400">#9B7BFF</color>
+    <color name="violet_200">#D3C6FF</color>
+    <color name="violet_100">#EDE7FF</color>
+    <color name="violet_50">#F7F4FF</color>
+    <color name="lilac">#C9B6FF</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="text_primary">#241247</color>
+    <color name="text_secondary">#6E5B96</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
